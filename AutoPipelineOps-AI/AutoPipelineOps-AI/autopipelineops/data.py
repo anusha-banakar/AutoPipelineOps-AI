@@ -1,4 +1,3 @@
-"""Training-only normalization, chronological windows, masked future targets."""
 import numpy as np
 import torch
 from torch.utils.data import Dataset
