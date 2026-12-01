@@ -1,4 +1,3 @@
-"""SLA directionality, risk, utility and validation (Equations 72–79)."""
 import numpy as np
 from .simulator import violations
 
