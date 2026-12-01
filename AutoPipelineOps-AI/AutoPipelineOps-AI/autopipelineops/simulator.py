@@ -1,6 +1,3 @@
-"""Discrete-time, causal queue/service simulator. Labels are separate from observables.
-All numerical outputs from this module are SIMULATED, not physical measurements.
-"""
 from dataclasses import dataclass, asdict
 import numpy as np
 import networkx as nx
