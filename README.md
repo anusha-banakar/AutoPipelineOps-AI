@@ -155,11 +155,11 @@ Python 3.10–3.12 is recommended.
 ### 2. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/anusha-banakar/AutoPipelineOps-AI
 cd AutoPipelineOps-AI
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual GitHub repository URL.
+Replace `https://github.com/anusha-banakar/AutoPipelineOps-AI` with your actual GitHub repository URL.
 
 ### 3. Create a Virtual Environment
 
@@ -407,14 +407,6 @@ The project provides configurable execution settings through YAML files.
 The configuration files control experiment settings, model parameters, workload characteristics, service topology, recovery settings, and evaluation options.
 
 Execution outputs are saved in the specified results directory. Checkpoints and configuration files can be used to reproduce and inspect individual runs.
-
-## Safety and Usage
-
-- Keep runtime control endpoints restricted to trusted local environments.
-- Do not expose the HTTP control interface to public networks.
-- Use appropriate resource limits when executing full configurations.
-- Follow the original licensing and usage conditions of external datasets and software dependencies.
-- Verify the deployment environment before using recovery operations on operational systems.
 ## Future Enhancements
 
 Potential extensions include:
