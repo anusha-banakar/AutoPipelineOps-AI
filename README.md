@@ -122,12 +122,6 @@ AutoPipelineOps-AI/
 │   ├── unit_tests.log
 │   └── verified_replay.json
 │
-├── notebooks/
-│   ├── 01_Quick_Demo.ipynb
-│   ├── 02_Model_Training.ipynb
-│   ├── 03_Public_Benchmarks.ipynb
-│   └── 04_Results_Visualization.ipynb
-│
 ├── testbed/
 │   ├── Dockerfile
 │   ├── docker-compose.yml
