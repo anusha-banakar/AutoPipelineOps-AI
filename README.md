@@ -112,10 +112,6 @@ AutoPipelineOps-AI/
 │   ├── quick.yaml
 │   └── full.yaml
 │
-├── docs/
-│   ├── BENCHMARKS.md
-│   ├── METHODOLOGY.md
-│   └── VERIFICATION.md
 │
 ├── examples/
 │   ├── verified_http_lab/
@@ -135,7 +131,6 @@ AutoPipelineOps-AI/
 ├── testbed/
 │   ├── Dockerfile
 │   ├── docker-compose.yml
-│   ├── README.md
 │   ├── run_lab.py
 │   └── service.py
 │
@@ -316,7 +311,6 @@ python -m autopipelineops benchmark rcaeval --data data/rcaeval --suite RE2 --ho
 python -m autopipelineops benchmark alibaba --data /path/to/batch_task.csv --horizon 300 --out results/alibaba
 ```
 
-**Note:** Benchmark datasets must be obtained separately. Refer to `docs/BENCHMARKS.md` for dataset formats and usage instructions.
 
 ## Real-Time HTTP Runtime Demonstration
 
@@ -369,8 +363,6 @@ Stop the services:
 ```bash
 docker compose -f testbed/docker-compose.yml down
 ```
-
-The HTTP runtime lab uses a rule-based recovery controller and is isolated from the learned recovery model. It is intended for controlled local testing, not direct production deployment.
 
 ## Results and Performance Evaluation
 
@@ -426,14 +418,6 @@ Execution outputs are saved in the specified results directory. Checkpoints and 
 
 The framework includes a configurable simulation environment for evaluating pipeline behavior, alongside separate public benchmark evaluation and local HTTP runtime testing. Simulation results and actual runtime measurements should be interpreted according to their respective execution environments.
 
-## Documentation
-
-Additional technical documentation is available in the `docs/` directory:
-
-- `METHODOLOGY.md` – Detailed methodology and algorithm mapping.
-- `BENCHMARKS.md` – Public benchmark datasets and evaluation procedures.
-- `VERIFICATION.md` – Implementation verification and execution information.
-
 ## Safety and Usage
 
 - Keep runtime control endpoints restricted to trusted local environments.
@@ -455,10 +439,3 @@ Potential extensions include:
 - Integration with cloud-native monitoring platforms.
 - Production-oriented deployment and security mechanisms.
 
-## License
-
-Please establish and add the appropriate license before distributing this repository publicly. Ensure that all external datasets, dependencies, and third-party components are used according to their respective licenses.
-
-## Acknowledgement
-
-This project brings together multimodal deep learning, graph-based root cause analysis, reinforcement learning, and SLA-aware recovery techniques to support intelligent and reliable hybrid data pipeline operations.
