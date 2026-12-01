@@ -1,6 +1,3 @@
-"""Equations 58–86: masked action selection, outcome learning, history prior and TD refinement.
-The executor is intentionally sandboxed; it does not run arbitrary shell commands.
-"""
 from dataclasses import dataclass
 from collections import deque
 import numpy as np
