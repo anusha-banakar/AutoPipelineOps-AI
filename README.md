@@ -132,8 +132,6 @@ AutoPipelineOps-AI/
 │   ├── test_benchmarks.py
 │   └── test_core.py
 │
-├── .gitignore
-├── CITATION.cff
 ├── main.py
 ├── pyproject.toml
 ├── requirements.txt
