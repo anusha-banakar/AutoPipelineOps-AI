@@ -1,4 +1,3 @@
-"""Tiny generated fixtures validate formats only; never research dataset results."""
 from pathlib import Path
 import numpy as np
 import pandas as pd
