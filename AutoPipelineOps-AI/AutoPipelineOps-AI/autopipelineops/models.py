@@ -1,4 +1,3 @@
-"""Equations 27–43: TCN–GRU, statistical MLP, log transformer, edge-weighted GAT, VAE and forecasting."""
 import torch
 from torch import nn
 from torch.nn import functional as F
