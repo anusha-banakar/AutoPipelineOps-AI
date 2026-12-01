@@ -1,4 +1,3 @@
-"""Restore a locally generated, trusted checkpoint for reproducible replay."""
 from pathlib import Path
 import torch
 import numpy as np
