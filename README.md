@@ -396,7 +396,6 @@ The framework supports the export of figures in:
 - PDF.
 - SVG.
 
-Existing verified example outputs are available in the `examples/` directory.
 
 ## Reproducibility and Configuration
 
@@ -409,8 +408,6 @@ The configuration files control experiment settings, model parameters, workload 
 
 Execution outputs are saved in the specified results directory. Checkpoints and configuration files can be used to reproduce and inspect individual runs.
 
-The framework includes a configurable simulation environment for evaluating pipeline behavior, alongside separate public benchmark evaluation and local HTTP runtime testing. Simulation results and actual runtime measurements should be interpreted according to their respective execution environments.
-
 ## Safety and Usage
 
 - Keep runtime control endpoints restricted to trusted local environments.
@@ -418,7 +415,6 @@ The framework includes a configurable simulation environment for evaluating pipe
 - Use appropriate resource limits when executing full configurations.
 - Follow the original licensing and usage conditions of external datasets and software dependencies.
 - Verify the deployment environment before using recovery operations on operational systems.
-
 ## Future Enhancements
 
 Potential extensions include:
