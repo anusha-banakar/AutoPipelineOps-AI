@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1478975543.svg)](https://doi.org/10.5281/zenodo.24715086)
 # AutoPipelineOps-AI
 
 ## Self-Healing Hybrid Data Pipelines Using Graph-Guided Root Cause Analysis and Service Level Agreement (SLA)-Aware Recovery
