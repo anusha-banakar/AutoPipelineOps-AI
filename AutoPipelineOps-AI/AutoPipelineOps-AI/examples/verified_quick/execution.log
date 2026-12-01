@@ -1,0 +1,9 @@
+Generating corpus: {'train': 51, 'val': 17, 'test': 17, 'unseen': 9}
+epoch 1: train=0.55308, val=0.41119
+epoch 2: train=0.33589, val=0.25612
+Frozen model: computing causal-window predictions
+RCA temperature 0.02333; training recovery policy
+Policy frozen: 143 training transitions
+Evaluating val (17 runs)
+Evaluating test (17 runs)
+Evaluating unseen (9 runs)

@@ -1,0 +1,1395 @@
+{
+  "train": [
+    {
+      "run_id": "known-00025",
+      "seed": 1802176944,
+      "fault": "auth_failure",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 0,
+      "topology": 0,
+      "onset": 29,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00034",
+      "seed": 961926061,
+      "fault": "cpu_saturation",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 28,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00063",
+      "seed": 317740784,
+      "fault": "memory_pressure",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 0,
+      "topology": 1,
+      "onset": 14,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00047",
+      "seed": 1796096056,
+      "fault": "task_crash",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 1,
+      "onset": 23,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00037",
+      "seed": 2016960990,
+      "fault": "network_delay",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 1,
+      "onset": 24,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00024",
+      "seed": 199193662,
+      "fault": "queue_congestion",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 2,
+      "topology": 0,
+      "onset": 21,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00058",
+      "seed": 1429314679,
+      "fault": "schema_drift",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 1,
+      "topology": 0,
+      "onset": 33,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00042",
+      "seed": 296610434,
+      "fault": "source_delay",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 2,
+      "topology": 1,
+      "onset": 29,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00046",
+      "seed": 78900282,
+      "fault": "connector_timeout",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 0,
+      "topology": 0,
+      "onset": 22,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00026",
+      "seed": 874108579,
+      "fault": "checkpoint_loss",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 1,
+      "topology": 2,
+      "onset": 34,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00055",
+      "seed": 1355606696,
+      "fault": "compound",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 0,
+      "topology": 1,
+      "onset": 24,
+      "roots": [
+        4,
+        5
+      ],
+      "secondary": "task_crash",
+      "normal": false
+    },
+    {
+      "run_id": "known-00029",
+      "seed": 1295230384,
+      "fault": "missing_records",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 23,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00002",
+      "seed": 1326386527,
+      "fault": "schema_drift",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 21,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00059",
+      "seed": 930266636,
+      "fault": "malformed_input",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 25,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00069",
+      "seed": 1323745796,
+      "fault": "compound",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 0,
+      "topology": 1,
+      "onset": 28,
+      "roots": [
+        4,
+        3
+      ],
+      "secondary": "cpu_saturation",
+      "normal": false
+    },
+    {
+      "run_id": "known-00050",
+      "seed": 1185294499,
+      "fault": "disk_full",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 23,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00001",
+      "seed": 591317858,
+      "fault": "missing_records",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 19,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00038",
+      "seed": 1485292173,
+      "fault": "queue_congestion",
+      "severity": 0.65,
+      "mode": 2,
+      "workload": 1,
+      "topology": 1,
+      "onset": 15,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00051",
+      "seed": 1926892186,
+      "fault": "network_delay",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 16,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00033",
+      "seed": 1666791313,
+      "fault": "task_crash",
+      "severity": 0.65,
+      "mode": 2,
+      "workload": 2,
+      "topology": 0,
+      "onset": 30,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00021",
+      "seed": 13554097,
+      "fault": "memory_pressure",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 0,
+      "topology": 2,
+      "onset": 31,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00027",
+      "seed": 1086969293,
+      "fault": "compound",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 0,
+      "topology": 0,
+      "onset": 30,
+      "roots": [
+        4,
+        5
+      ],
+      "secondary": "task_crash",
+      "normal": false
+    },
+    {
+      "run_id": "known-00000",
+      "seed": 942098132,
+      "fault": "source_delay",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 0,
+      "topology": 2,
+      "onset": 32,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00016",
+      "seed": 2136423054,
+      "fault": "schema_drift",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 1,
+      "topology": 1,
+      "onset": 29,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00017",
+      "seed": 438897528,
+      "fault": "malformed_input",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 16,
+      "roots": [
+        1
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00018",
+      "seed": 206576843,
+      "fault": "connector_timeout",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 2,
+      "topology": 0,
+      "onset": 35,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00057",
+      "seed": 1433241289,
+      "fault": "missing_records",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 2,
+      "topology": 1,
+      "onset": 27,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00062",
+      "seed": 637534303,
+      "fault": "cpu_saturation",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 1,
+      "topology": 0,
+      "onset": 32,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00049",
+      "seed": 1587945034,
+      "fault": "memory_pressure",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 0,
+      "topology": 1,
+      "onset": 18,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00012",
+      "seed": 55728613,
+      "fault": "checkpoint_loss",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 2,
+      "topology": 0,
+      "onset": 23,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00048",
+      "seed": 657918136,
+      "fault": "cpu_saturation",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 2,
+      "topology": 1,
+      "onset": 19,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00039",
+      "seed": 1406488054,
+      "fault": "auth_failure",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 0,
+      "topology": 0,
+      "onset": 21,
+      "roots": [
+        6
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00065",
+      "seed": 2073150777,
+      "fault": "network_delay",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 2,
+      "topology": 2,
+      "onset": 35,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00031",
+      "seed": 1850131746,
+      "fault": "malformed_input",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 0,
+      "topology": 0,
+      "onset": 21,
+      "roots": [
+        1
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00032",
+      "seed": 1385937262,
+      "fault": "connector_timeout",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 1,
+      "topology": 2,
+      "onset": 15,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00014",
+      "seed": 1603487899,
+      "fault": "source_delay",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 2,
+      "topology": 2,
+      "onset": 18,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00011",
+      "seed": 1295517392,
+      "fault": "auth_failure",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 31,
+      "roots": [
+        1
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00066",
+      "seed": 1451847848,
+      "fault": "queue_congestion",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 0,
+      "topology": 0,
+      "onset": 30,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00040",
+      "seed": 1300209677,
+      "fault": "checkpoint_loss",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 35,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00036",
+      "seed": 1802182642,
+      "fault": "disk_full",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 1,
+      "topology": 1,
+      "onset": 30,
+      "roots": [
+        6
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00064",
+      "seed": 2035572481,
+      "fault": "disk_full",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 0,
+      "topology": 1,
+      "onset": 24,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00005",
+      "seed": 677898624,
+      "fault": "task_crash",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 2,
+      "topology": 1,
+      "onset": 21,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "normal-00002",
+      "seed": 381740590,
+      "fault": "normal",
+      "severity": 0.65,
+      "mode": 2,
+      "workload": 0,
+      "topology": 2,
+      "onset": 22,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00013",
+      "seed": 1996908912,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 2,
+      "topology": 2,
+      "onset": 15,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00010",
+      "seed": 390041819,
+      "fault": "normal",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 1,
+      "topology": 0,
+      "onset": 26,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00007",
+      "seed": 1839156445,
+      "fault": "normal",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 1,
+      "topology": 2,
+      "onset": 15,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00011",
+      "seed": 846686173,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 1,
+      "topology": 1,
+      "onset": 17,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00003",
+      "seed": 1734607305,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 1,
+      "topology": 1,
+      "onset": 19,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00000",
+      "seed": 172706787,
+      "fault": "normal",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 1,
+      "topology": 0,
+      "onset": 15,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00005",
+      "seed": 1287295498,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 0,
+      "topology": 1,
+      "onset": 20,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00012",
+      "seed": 1612405923,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 1,
+      "topology": 1,
+      "onset": 25,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    }
+  ],
+  "val": [
+    {
+      "run_id": "known-00054",
+      "seed": 1697212285,
+      "fault": "checkpoint_loss",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 1,
+      "topology": 1,
+      "onset": 20,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00035",
+      "seed": 943675841,
+      "fault": "memory_pressure",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 0,
+      "topology": 2,
+      "onset": 19,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00067",
+      "seed": 988370074,
+      "fault": "auth_failure",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 0,
+      "topology": 0,
+      "onset": 30,
+      "roots": [
+        6
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00004",
+      "seed": 1999907189,
+      "fault": "connector_timeout",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 2,
+      "topology": 1,
+      "onset": 27,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00015",
+      "seed": 472011203,
+      "fault": "missing_records",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 0,
+      "topology": 0,
+      "onset": 14,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00010",
+      "seed": 350827345,
+      "fault": "queue_congestion",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 1,
+      "topology": 2,
+      "onset": 19,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00008",
+      "seed": 1006028512,
+      "fault": "disk_full",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 1,
+      "topology": 2,
+      "onset": 25,
+      "roots": [
+        6
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00044",
+      "seed": 1343674218,
+      "fault": "schema_drift",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 2,
+      "topology": 2,
+      "onset": 30,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00020",
+      "seed": 477943799,
+      "fault": "cpu_saturation",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 2,
+      "topology": 2,
+      "onset": 34,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00041",
+      "seed": 273352479,
+      "fault": "compound",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 1,
+      "onset": 25,
+      "roots": [
+        3,
+        5
+      ],
+      "secondary": "cpu_saturation",
+      "normal": false
+    },
+    {
+      "run_id": "known-00023",
+      "seed": 1059666521,
+      "fault": "network_delay",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 1,
+      "topology": 2,
+      "onset": 29,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00045",
+      "seed": 809083954,
+      "fault": "malformed_input",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 34,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00028",
+      "seed": 764449257,
+      "fault": "source_delay",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 0,
+      "topology": 2,
+      "onset": 21,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00019",
+      "seed": 1284700656,
+      "fault": "task_crash",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 16,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "normal-00001",
+      "seed": 1167521123,
+      "fault": "normal",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 2,
+      "topology": 1,
+      "onset": 21,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00009",
+      "seed": 1709555395,
+      "fault": "normal",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 2,
+      "topology": 1,
+      "onset": 22,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00004",
+      "seed": 749428481,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 0,
+      "topology": 0,
+      "onset": 17,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    }
+  ],
+  "test": [
+    {
+      "run_id": "known-00061",
+      "seed": 2055690537,
+      "fault": "task_crash",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 0,
+      "onset": 18,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00022",
+      "seed": 902298515,
+      "fault": "disk_full",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 1,
+      "topology": 0,
+      "onset": 19,
+      "roots": [
+        6
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00060",
+      "seed": 422044897,
+      "fault": "connector_timeout",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 0,
+      "topology": 2,
+      "onset": 33,
+      "roots": [
+        2
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00030",
+      "seed": 513565778,
+      "fault": "schema_drift",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 0,
+      "topology": 2,
+      "onset": 27,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00043",
+      "seed": 1412244181,
+      "fault": "missing_records",
+      "severity": 0.65,
+      "mode": 2,
+      "workload": 1,
+      "topology": 0,
+      "onset": 22,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00053",
+      "seed": 830562294,
+      "fault": "auth_failure",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 1,
+      "topology": 1,
+      "onset": 17,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00003",
+      "seed": 597749664,
+      "fault": "malformed_input",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 0,
+      "topology": 1,
+      "onset": 34,
+      "roots": [
+        1
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00009",
+      "seed": 695028984,
+      "fault": "network_delay",
+      "severity": 0.9,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 31,
+      "roots": [
+        1
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00068",
+      "seed": 804442941,
+      "fault": "checkpoint_loss",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 0,
+      "topology": 1,
+      "onset": 22,
+      "roots": [
+        5
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00052",
+      "seed": 311907342,
+      "fault": "queue_congestion",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 2,
+      "topology": 1,
+      "onset": 19,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00007",
+      "seed": 1315253731,
+      "fault": "memory_pressure",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 1,
+      "topology": 2,
+      "onset": 17,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00006",
+      "seed": 1007211273,
+      "fault": "cpu_saturation",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 2,
+      "topology": 0,
+      "onset": 29,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "known-00013",
+      "seed": 541797004,
+      "fault": "compound",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 0,
+      "topology": 0,
+      "onset": 29,
+      "roots": [
+        4,
+        2
+      ],
+      "secondary": "cpu_saturation",
+      "normal": false
+    },
+    {
+      "run_id": "known-00056",
+      "seed": 643394690,
+      "fault": "source_delay",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 0,
+      "topology": 0,
+      "onset": 28,
+      "roots": [
+        0
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "normal-00008",
+      "seed": 2135942440,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 2,
+      "topology": 0,
+      "onset": 30,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00006",
+      "seed": 108642664,
+      "fault": "normal",
+      "severity": 0.35,
+      "mode": 0,
+      "workload": 0,
+      "topology": 1,
+      "onset": 20,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    },
+    {
+      "run_id": "normal-00014",
+      "seed": 1746467297,
+      "fault": "normal",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 1,
+      "topology": 0,
+      "onset": 28,
+      "roots": [],
+      "secondary": "",
+      "normal": true
+    }
+  ],
+  "unseen": [
+    {
+      "run_id": "unseen-00000",
+      "seed": 739450179,
+      "fault": "dependency_deadlock",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 1,
+      "topology": 2,
+      "onset": 18,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00001",
+      "seed": 1867973254,
+      "fault": "retry_storm",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 1,
+      "topology": 1,
+      "onset": 19,
+      "roots": [
+        7
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00002",
+      "seed": 762962107,
+      "fault": "intermediate_loss",
+      "severity": 0.35,
+      "mode": 2,
+      "workload": 2,
+      "topology": 2,
+      "onset": 30,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00003",
+      "seed": 1833227246,
+      "fault": "dependency_deadlock",
+      "severity": 0.9,
+      "mode": 0,
+      "workload": 0,
+      "topology": 0,
+      "onset": 23,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00004",
+      "seed": 15860070,
+      "fault": "retry_storm",
+      "severity": 0.65,
+      "mode": 0,
+      "workload": 2,
+      "topology": 0,
+      "onset": 29,
+      "roots": [
+        7
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00005",
+      "seed": 1209640955,
+      "fault": "intermediate_loss",
+      "severity": 0.35,
+      "mode": 1,
+      "workload": 1,
+      "topology": 0,
+      "onset": 28,
+      "roots": [
+        3
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00006",
+      "seed": 248614247,
+      "fault": "dependency_deadlock",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 2,
+      "topology": 2,
+      "onset": 24,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00007",
+      "seed": 1415685343,
+      "fault": "retry_storm",
+      "severity": 0.9,
+      "mode": 2,
+      "workload": 2,
+      "topology": 2,
+      "onset": 15,
+      "roots": [
+        7
+      ],
+      "secondary": "",
+      "normal": false
+    },
+    {
+      "run_id": "unseen-00008",
+      "seed": 2094178569,
+      "fault": "intermediate_loss",
+      "severity": 0.65,
+      "mode": 1,
+      "workload": 2,
+      "topology": 2,
+      "onset": 16,
+      "roots": [
+        4
+      ],
+      "secondary": "",
+      "normal": false
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "data": "generated format fixtures, not external datasets",
+  "hdfs_cli": "passed",
+  "bgl_cli": "passed",
+  "rcaeval_csv_cli": "passed",
+  "alibaba_cli": "passed",
+  "actual_public_benchmark_runs": false,
+  "parquet_download_tested": false
+}

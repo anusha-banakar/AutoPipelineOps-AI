@@ -1,0 +1,20 @@
+{
+  "environment": "isolated real HTTP process lab, NOT physical hybrid manuscript testbed",
+  "controller": "rule-based approved reset",
+  "fault": "error",
+  "injection_cycle": 4,
+  "detection_cycle": 4,
+  "recovery_confirmed_cycle": 7,
+  "success": true,
+  "selected_action": {
+    "cycle": 4,
+    "action": "approved_service_reset",
+    "candidate": "processor",
+    "accepted": true,
+    "duration_ms": 0.6039789998339984
+  },
+  "cycles": 14,
+  "validation_cycles": 3,
+  "sla_latency_ms": 150,
+  "observed_sla_compliance": 0.9285714285714286
+}

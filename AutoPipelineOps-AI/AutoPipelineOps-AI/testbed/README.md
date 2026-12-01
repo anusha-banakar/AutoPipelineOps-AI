@@ -1,0 +1,3 @@
+# Isolated runtime lab
+
+The lab runs a source, processor, and sink as three real HTTP processes or Docker services. Use `python testbed/run_lab.py --local --fault error` from the repository root. `delay` is also supported. The controller uses a simple measured span-based rule, performs an approved reset using a temporary control token, validates transformed record contents and measures actual HTTP latency. It does not deploy the trained simulator model or the manuscript's physical hybrid stack. The Docker configuration publishes ports only on loopback and drops capabilities. Local control endpoints are intentionally isolated; do not deploy these services to the public Internet or production. The lab outputs metrics, logs, traces and events as JSONL plus a summary.

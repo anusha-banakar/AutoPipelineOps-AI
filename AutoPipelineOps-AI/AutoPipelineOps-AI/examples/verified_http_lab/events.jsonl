@@ -1,0 +1,16 @@
+{"cycle": 0, "event": "sla_observation", "latency_ms": 2.5237180000203807, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 1, "event": "sla_observation", "latency_ms": 3.2046199999058445, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 2, "event": "sla_observation", "latency_ms": 3.4542600001259416, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 3, "event": "sla_observation", "latency_ms": 4.59453600001325, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 4, "event": "lab_fault_injected", "ground_truth_component": "processor", "mode": "error"}
+{"cycle": 4, "event": "sla_observation", "latency_ms": 1.8453530001352192, "compliant": false, "received_records": 16, "data_correct": false}
+{"cycle": 4, "action": "approved_service_reset", "candidate": "processor", "accepted": true, "duration_ms": 0.6039789998339984}
+{"cycle": 5, "event": "sla_observation", "latency_ms": 2.9862750000120286, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 6, "event": "sla_observation", "latency_ms": 3.26146899988089, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 7, "event": "sla_observation", "latency_ms": 4.374665000113964, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 8, "event": "sla_observation", "latency_ms": 6.357183999853078, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 9, "event": "sla_observation", "latency_ms": 3.1987749998734216, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 10, "event": "sla_observation", "latency_ms": 3.5015400001157104, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 11, "event": "sla_observation", "latency_ms": 4.028273000130866, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 12, "event": "sla_observation", "latency_ms": 3.124543000012636, "compliant": true, "received_records": 16, "data_correct": true}
+{"cycle": 13, "event": "sla_observation", "latency_ms": 4.561997000109841, "compliant": true, "received_records": 16, "data_correct": true}

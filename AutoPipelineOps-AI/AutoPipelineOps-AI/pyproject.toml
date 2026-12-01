@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "autopipelineops-ai"
+version = "0.1.0"
+description = "Research implementation of multimodal pipeline observability, RCA and SLA-aware recovery"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.1", "pandas>=1.5", "scipy>=1.10", "scikit-learn>=1.2", "networkx>=3.0", "matplotlib>=3.6", "PyYAML>=6"]
+[project.optional-dependencies]
+benchmarks = ["pyarrow>=14", "huggingface-hub>=0.23"]
+tuning = ["optuna>=3"]
+test = ["pytest>=7"]
+[project.scripts]
+autopipelineops = "autopipelineops.cli:main"
+[tool.setuptools.packages.find]
+include = ["autopipelineops*"]

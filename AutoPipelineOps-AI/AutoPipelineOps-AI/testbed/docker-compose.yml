@@ -1,0 +1,25 @@
+services:
+  source:
+    build: .
+    environment:
+      LAB_ROLE: source
+      LAB_TOKEN: ${LAB_TOKEN:?Set a unique lab token}
+    ports: ["127.0.0.1:18081:8080"]
+    read_only: true
+    cap_drop: [ALL]
+  processor:
+    build: .
+    environment:
+      LAB_ROLE: processor
+      LAB_TOKEN: ${LAB_TOKEN:?Set a unique lab token}
+    ports: ["127.0.0.1:18082:8080"]
+    read_only: true
+    cap_drop: [ALL]
+  sink:
+    build: .
+    environment:
+      LAB_ROLE: sink
+      LAB_TOKEN: ${LAB_TOKEN:?Set a unique lab token}
+    ports: ["127.0.0.1:18083:8080"]
+    read_only: true
+    cap_drop: [ALL]

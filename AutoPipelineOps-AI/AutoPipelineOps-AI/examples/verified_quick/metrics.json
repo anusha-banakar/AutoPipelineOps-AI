@@ -1,0 +1,209 @@
+{
+  "val": {
+    "anomaly": {
+      "accuracy": 0.9720072239422085,
+      "precision": 0.898805340829234,
+      "recall": 0.9460059171597633,
+      "f1": 0.9218018018018018,
+      "roc_auc": 0.9876931166789942,
+      "pr_auc": 0.9814124395291198,
+      "fpr": 0.0225,
+      "detection_delay_s": 5.0,
+      "event_detection_rate": 1.0,
+      "normal_run_false_alarm_rate": 0.6666666666666666
+    },
+    "failure": {
+      "accuracy": 0.9625902992776058,
+      "precision": 0.867741935483871,
+      "recall": 0.7211796246648794,
+      "f1": 0.787701317715959,
+      "roc_auc": 0.941942142277129,
+      "pr_auc": 0.865968488766302,
+      "fpr": 0.011704253497002569,
+      "brier": 0.03790929540991783,
+      "ece": 0.08657973249884027,
+      "ttf_mae_s": 7.082905017658469,
+      "advance_warning_s": 27.666666666666668,
+      "warning_count": 15
+    },
+    "sla_forecast": {
+      "accuracy": 0.5933952528379773,
+      "precision": 1.0,
+      "recall": 0.11060948081264109,
+      "f1": 0.1991869918699187,
+      "roc_auc": 0.9020762344539908,
+      "pr_auc": 0.9161074697252104,
+      "fpr": 0.0,
+      "brier": 0.20917166769504547,
+      "ece": 0.25014082332390625
+    },
+    "rca": {
+      "top1": 0.9285714285714286,
+      "top3": 1.0,
+      "top5": 1.0,
+      "mrr": 0.9642857142857143,
+      "candidate_recall": 1.0,
+      "category_accuracy": 0.42857142857142855,
+      "path_proxy_accuracy": 0.42857142857142855,
+      "localization_compute_s": 0.0032084187857240715
+    },
+    "recovery": {
+      "success_rate": 0.14285714285714285,
+      "mttr_s": 137.5,
+      "confirmed_count": 2,
+      "incident_count": 14,
+      "rollback_rate": 0.21428571428571427,
+      "recurrence_rate": 0.0,
+      "mean_cost": 0.4414285714285714,
+      "mean_disruption": 0.3221428571428571,
+      "post_sla_compliance": 0.5714285714285714,
+      "violation_rate": 0.27976190476190477,
+      "violation_severity": 0.10559012855931792,
+      "pvr_observational": null,
+      "pvr_matched_no_action": null,
+      "matched_warning_count": 0,
+      "warning_count": 0,
+      "downtime_s": 4.642857142857143
+    }
+  },
+  "test": {
+    "anomaly": {
+      "accuracy": 0.929437564499484,
+      "precision": 0.7818366311516997,
+      "recall": 0.9294330518697226,
+      "f1": 0.8492697712868559,
+      "roc_auc": 0.9816737220616454,
+      "pr_auc": 0.9708699596554211,
+      "fpr": 0.07056120774532326,
+      "detection_delay_s": 5.714285714285714,
+      "event_detection_rate": 1.0,
+      "normal_run_false_alarm_rate": 0.0
+    },
+    "failure": {
+      "accuracy": 0.9489164086687306,
+      "precision": 0.7546468401486989,
+      "recall": 0.6059701492537314,
+      "f1": 0.6721854304635762,
+      "roc_auc": 0.9111149982929183,
+      "pr_auc": 0.7448788671590786,
+      "fpr": 0.01863880259813612,
+      "brier": 0.046319928020238876,
+      "ece": 0.0790451766973048,
+      "ttf_mae_s": 7.614294427010551,
+      "advance_warning_s": 28.636363636363637,
+      "warning_count": 11
+    },
+    "sla_forecast": {
+      "accuracy": 0.6274509803921569,
+      "precision": 1.0,
+      "recall": 0.14657210401891252,
+      "f1": 0.2556701030927835,
+      "roc_auc": 0.8889841443032933,
+      "pr_auc": 0.9023609379472223,
+      "fpr": 0.0,
+      "brier": 0.20362628996372223,
+      "ece": 0.1984462416485736
+    },
+    "rca": {
+      "top1": 0.8571428571428571,
+      "top3": 0.9285714285714286,
+      "top5": 1.0,
+      "mrr": 0.9107142857142857,
+      "candidate_recall": 1.0,
+      "category_accuracy": 0.2857142857142857,
+      "path_proxy_accuracy": 0.42857142857142855,
+      "localization_compute_s": 0.0031737832142653133
+    },
+    "recovery": {
+      "success_rate": 0.14285714285714285,
+      "mttr_s": 137.5,
+      "confirmed_count": 2,
+      "incident_count": 14,
+      "rollback_rate": 0.0,
+      "recurrence_rate": 0.0,
+      "mean_cost": 0.4121428571428571,
+      "mean_disruption": 0.2742857142857143,
+      "post_sla_compliance": 0.7142857142857143,
+      "violation_rate": 0.20535714285714285,
+      "violation_severity": 0.02974605733494944,
+      "pvr_observational": 0.0,
+      "pvr_matched_no_action": 0.0,
+      "matched_warning_count": 1,
+      "warning_count": 1,
+      "downtime_s": 3.5714285714285716
+    }
+  },
+  "unseen": {
+    "anomaly": {
+      "accuracy": 0.9368908382066277,
+      "precision": 0.7635270541082164,
+      "recall": 0.9707006369426752,
+      "f1": 0.854739203589456,
+      "roc_auc": 0.9936766311700822,
+      "pr_auc": 0.992607718308897,
+      "fpr": 0.07110575474540524,
+      "detection_delay_s": 5.0,
+      "event_detection_rate": 1.0,
+      "normal_run_false_alarm_rate": null
+    },
+    "failure": {
+      "accuracy": 0.9498050682261209,
+      "precision": 0.9408983451536643,
+      "recall": 0.687392055267703,
+      "f1": 0.7944111776447106,
+      "roc_auc": 0.9161028430039565,
+      "pr_auc": 0.8695027506314809,
+      "fpr": 0.0070921985815602835,
+      "brier": 0.04954575002193451,
+      "ece": 0.10048524313379391,
+      "ttf_mae_s": 6.01877331218983,
+      "advance_warning_s": 28.333333333333332,
+      "warning_count": 6
+    },
+    "sla_forecast": {
+      "accuracy": 0.4697855750487329,
+      "precision": 1.0,
+      "recall": 0.07167235494880546,
+      "f1": 0.1337579617834395,
+      "roc_auc": 0.8711293825628297,
+      "pr_auc": 0.936396407954295,
+      "fpr": 0.0,
+      "brier": 0.2559276819229126,
+      "ece": 0.29474334046970796
+    },
+    "rca": {
+      "top1": 0.8888888888888888,
+      "top3": 1.0,
+      "top5": 1.0,
+      "mrr": 0.9444444444444444,
+      "candidate_recall": 1.0,
+      "category_accuracy": 0.0,
+      "path_proxy_accuracy": 0.5555555555555556,
+      "localization_compute_s": 0.0031587864444494094
+    },
+    "recovery": {
+      "success_rate": 0.0,
+      "mttr_s": null,
+      "confirmed_count": 0,
+      "incident_count": 9,
+      "rollback_rate": 0.5555555555555556,
+      "recurrence_rate": null,
+      "mean_cost": 0.51,
+      "mean_disruption": 0.3911111111111112,
+      "post_sla_compliance": 0.3333333333333333,
+      "violation_rate": 0.4521604938271605,
+      "violation_severity": 0.18894972992590447,
+      "pvr_observational": null,
+      "pvr_matched_no_action": null,
+      "matched_warning_count": 0,
+      "warning_count": 0,
+      "downtime_s": 0.0
+    }
+  },
+  "compute": {
+    "model_parameters": 66433,
+    "mean_batched_inference_s_per_window": 0.00027399249660166694,
+    "training_policy_transitions": 143,
+    "total_wall_s": 20.226387308000085
+  }
+}
