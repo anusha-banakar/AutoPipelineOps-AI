@@ -159,8 +159,6 @@ git clone https://github.com/anusha-banakar/AutoPipelineOps-AI
 cd AutoPipelineOps-AI
 ```
 
-Replace `https://github.com/anusha-banakar/AutoPipelineOps-AI` with your actual GitHub repository URL.
-
 ### 3. Create a Virtual Environment
 
 **Windows:**
