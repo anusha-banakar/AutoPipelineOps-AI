@@ -1,6 +1,3 @@
-"""Task-specific external validation; no unavailable modalities or recovery labels are fabricated.
-See docs/BENCHMARKS.md for official sources and the precise evaluation protocol.
-"""
 from pathlib import Path
 from collections import defaultdict, deque
 import hashlib,re,json, math
