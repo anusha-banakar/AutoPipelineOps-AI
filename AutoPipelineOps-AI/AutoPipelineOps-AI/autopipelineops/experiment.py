@@ -1,4 +1,3 @@
-"""End-to-end orchestrator. Every output is computed from actual code execution."""
 from pathlib import Path
 from dataclasses import asdict,replace
 import time
