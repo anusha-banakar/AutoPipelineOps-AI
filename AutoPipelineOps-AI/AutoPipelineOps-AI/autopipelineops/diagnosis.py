@@ -1,6 +1,3 @@
-"""Equations 44–57: graph-constrained evidence, calibrated confidence, bounded paths.
-Lagged influence is a supervised predictive proxy, not identification of a real causal effect.
-"""
 from dataclasses import dataclass
 import numpy as np
 import networkx as nx
