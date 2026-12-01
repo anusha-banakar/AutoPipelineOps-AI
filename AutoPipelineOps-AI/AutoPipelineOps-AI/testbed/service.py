@@ -1,6 +1,3 @@
-"""Small real HTTP pipeline service for an isolated runtime lab.
-No external production adapters, no privileged system commands.
-"""
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json, os, time, argparse, threading, hashlib
 from urllib.parse import urlparse
