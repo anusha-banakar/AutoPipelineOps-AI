@@ -1,6 +1,3 @@
-"""Execute real local HTTP requests and a guarded recovery demonstration.
-The default controller is a simple rule-based test harness, not a reproduction of the paper's physical testbed.
-"""
 from pathlib import Path
 import argparse, json, os, time, sys, subprocess, socket, secrets
 from urllib.request import Request,urlopen
