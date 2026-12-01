@@ -1,4 +1,3 @@
-"""Evaluation only: true labels never enter inference or action selection."""
 import numpy as np
 import pandas as pd
 from scipy import stats
