@@ -1,4 +1,3 @@
-"""Validation-only tuning and measured neural scaling experiment."""
 from pathlib import Path
 from dataclasses import replace
 import time
